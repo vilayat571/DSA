@@ -1,0 +1,13 @@
+1. BST-də height nədir, necə tapılır?
+2. Depth nədir, necə tapılır?
+3. insert?
+4. sort?
+5. inorder
+6. delete, preorder, postorder nə edir
+7. balanced tree
+8. bfs 
+9. dfs
+10. bst, tre və bt arasındakı fərqlər
+11. search
+12. node, leaf, root, child
+13. tree obyekt strukturu
